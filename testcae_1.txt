@@ -1,0 +1,11 @@
+# File chứa các message để test RSA
+# Mỗi dòng = 1 message. Dòng bắt đầu bằng # là comment, dòng trống bị bỏ qua.
+
+Hello RSA!
+Bảo mật thông tin 2024
+The quick brown fox jumps over the lazy dog
+1234567890
+!@#$%^&*()_+-=[]{}|;':,./<>?
+Tin nhắn bí mật: gặp nhau lúc 9 giờ tối
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
